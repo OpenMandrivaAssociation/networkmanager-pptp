@@ -4,10 +4,10 @@
 Summary:	NetworkManager VPN integration for PPTP
 Name:		networkmanager-pptp
 Version:	1.2.12
-Release:	2
+Release:	3
 License:	GPLv2+
 Group:		System/Base
-Url:		https://www.gnome.org/projects/NetworkManager/
+Url:		https://wiki.gnome.org/Projects/NetworkManager
 Source0:	http://ftp.gnome.org/pub/GNOME/sources/NetworkManager-pptp/%{url_ver}/NetworkManager-pptp-%{version}.tar.xz
 
 BuildRequires:	autoconf
